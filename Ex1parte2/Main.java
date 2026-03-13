@@ -37,7 +37,7 @@ public class Main {
             System.out.println("digite a altura:");
             double altura = sc.nextDouble();
 
-            System.out.println("digite o pesoo:");
+            System.out.println("digite o peso:");
             double peso = sc.nextDouble();
             sc.nextLine();
 
